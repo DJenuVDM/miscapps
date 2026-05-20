@@ -1,0 +1,298 @@
+/* MiscApps stylesheet */
+
+window {
+  background-color: #0f0f0f;
+  color: #f0ede8;
+}
+
+/* ── Title bar ─────────────────────────────────────────────── */
+.titlebar-box {
+  background-color: #1a1a1a;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  padding: 8px 16px;
+}
+
+.app-title {
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+  font-size: 13px;
+  font-weight: 700;
+  color: #c8f562;
+  letter-spacing: 2px;
+}
+
+/* ── Buttons ────────────────────────────────────────────────── */
+button {
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+}
+
+.btn-add {
+  background-color: #c8f562;
+  color: #111111;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 6px;
+  padding: 6px 14px;
+  border: none;
+}
+
+.btn-add:hover {
+  background-color: #d6f97a;
+}
+
+.btn-run {
+  background-color: #c8f562;
+  color: #111111;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 8px 20px;
+  border: none;
+}
+
+.btn-run:hover {
+  background-color: #d6f97a;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: #888884;
+  font-size: 12px;
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 6px;
+  padding: 6px 12px;
+}
+
+.btn-secondary:hover {
+  color: #f0ede8;
+  background-color: #242424;
+}
+
+.btn-ghost {
+  background-color: transparent;
+  color: #888884;
+  font-size: 12px;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+}
+
+.btn-ghost:hover {
+  color: #f0ede8;
+}
+
+.btn-danger {
+  background-color: transparent;
+  color: #ff6b6b;
+  font-size: 12px;
+  border: 1px solid rgba(255,107,107,0.3);
+  border-radius: 6px;
+  padding: 6px 12px;
+}
+
+.btn-danger:hover {
+  background-color: rgba(255,107,107,0.1);
+}
+
+/* ── Search bar ─────────────────────────────────────────────── */
+.search-bar {
+  background-color: #1a1a1a;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  padding: 10px 16px;
+}
+
+entry {
+  background-color: #242424;
+  color: #f0ede8;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px;
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+  font-size: 13px;
+  padding: 6px 12px;
+  caret-color: #c8f562;
+}
+
+entry:focus {
+  border-color: #c8f562;
+  box-shadow: none;
+}
+
+/* ── App grid cards ─────────────────────────────────────────── */
+.app-card {
+  background-color: #1a1a1a;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 10px;
+  padding: 14px;
+  margin: 4px;
+  transition: all 200ms ease;
+}
+
+.app-card:hover {
+  background-color: #242424;
+  border-color: rgba(255,255,255,0.18);
+}
+
+.card-icon-label {
+  font-size: 28px;
+  color: #c8f562;
+}
+
+.card-name {
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+  font-size: 13px;
+  font-weight: 700;
+  color: #f0ede8;
+}
+
+.card-cmd {
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+  font-size: 10px;
+  color: #888884;
+  background-color: #242424;
+  border-radius: 4px;
+  padding: 2px 6px;
+}
+
+/* ── Detail view ────────────────────────────────────────────── */
+.detail-header {
+  background-color: #1a1a1a;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  padding: 16px 20px;
+}
+
+.detail-name {
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+  font-size: 20px;
+  font-weight: 700;
+  color: #f0ede8;
+}
+
+.detail-cmd-label {
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+  font-size: 11px;
+  color: #888884;
+}
+
+.detail-body {
+  padding: 20px;
+}
+
+.section-label {
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+  font-size: 10px;
+  font-weight: 700;
+  color: #888884;
+  letter-spacing: 2px;
+}
+
+.desc-box {
+  background-color: #1a1a1a;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 8px;
+  padding: 14px 16px;
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+  font-size: 13px;
+  color: #f0ede8;
+}
+
+.meta-card {
+  background-color: #1a1a1a;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin: 4px;
+}
+
+.meta-label {
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+  font-size: 10px;
+  color: #888884;
+  letter-spacing: 1px;
+}
+
+.meta-value {
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+  font-size: 12px;
+  color: #f0ede8;
+}
+
+.gh-link {
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+  font-size: 12px;
+  color: #c8f562;
+  text-decoration: none;
+}
+
+/* ── Dialog ─────────────────────────────────────────────────── */
+dialog {
+  background-color: #1a1a1a;
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 12px;
+  color: #f0ede8;
+}
+
+.dialog-title {
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: #f0ede8;
+}
+
+.field-label {
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+  font-size: 10px;
+  font-weight: 700;
+  color: #888884;
+  letter-spacing: 1px;
+}
+
+.desktop-row {
+  background-color: #242424;
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin: 2px 0;
+}
+
+.desktop-row:hover {
+  background-color: #2e2e2e;
+}
+
+.desktop-row-name {
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+  font-size: 13px;
+  font-weight: 700;
+  color: #f0ede8;
+}
+
+.desktop-row-comment {
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+  font-size: 11px;
+  color: #888884;
+}
+
+/* ── Empty state ────────────────────────────────────────────── */
+.empty-icon {
+  font-size: 48px;
+  color: rgba(200,245,98,0.2);
+}
+
+.empty-label {
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+  font-size: 14px;
+  color: #888884;
+}
+
+.empty-sub {
+  font-family: "JetBrains Mono", "Fira Mono", monospace;
+  font-size: 12px;
+  color: #555552;
+}
+
+/* ── Scrolled areas ─────────────────────────────────────────── */
+scrolledwindow {
+  background-color: #0f0f0f;
+}
+
+.grid-area {
+  background-color: #0f0f0f;
+  padding: 12px;
+}

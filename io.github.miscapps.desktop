@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=MiscApps
+Comment=Personal miscellaneous app launcher
+Exec=miscapps
+Icon=miscapps
+Categories=Utility;
+Terminal=false
+StartupNotify=true
